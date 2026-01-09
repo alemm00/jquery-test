@@ -37,5 +37,11 @@ $ (document).ready(
                 $("#targetBox").slideDown();
             }
         );
+        //Efecto toggle: cambia automaticamente entre slideUp y slideDown
+        $("#btnToggle").click(
+            function() {
+                $("#targetBox").slideToggle();
+            }
+        );
     }
 );
