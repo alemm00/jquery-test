@@ -11,6 +11,18 @@ $ (document).ready(
                 $("#targetBox").show("slow");
             }
         );
-        
+        //2. Efectos fadin: manipular la opacidad 
+        //fadeOut: desvanecer
+        $("#btnFadeOut").click(
+            function() {
+                $("#targetBox").fadeOut(1000); //se desvanecera en un 1s
+            }
+        );
+        //fadeIn: aparecer el elemento desde una opacidad 0 hasta 1
+        $("#btnFadeIn").click(
+            function() {
+                $("#targetBox").fadeIn(1000);
+            }
+        );
     }
 );
