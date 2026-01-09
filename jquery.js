@@ -24,5 +24,18 @@ $ (document).ready(
                 $("#targetBox").fadeIn(1000);
             }
         );
+        //3. Efectos de sliding: manipulan la altura del elemento (height)
+        //slideUp: reduce gradualmente la altura del elementos hasta llegar a 0
+        $("#btnSlideUp").click(
+            function() {
+                $("#targetBox").slideUp();
+            }
+        );
+        //slideDown: aumentar gradualmente la altura del elemento hasta llegar al 100%
+        $("#btnSlideDown").click(
+            function() {
+                $("#targetBox").slideDown();
+            }
+        );
     }
 );
